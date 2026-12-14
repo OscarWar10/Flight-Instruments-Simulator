@@ -11,7 +11,7 @@ El sistema consiste en una maqueta de avión equipada con un **Microcontrolador 
 - **MATLAB/Simulink (Simulador Instrumentos de Vuelo)**: Aplicación en la que se muestran los seis instrumentos de vuelo principales (Six Pack). Airspeed Indicator, Attitude Indicator, Altimeter, Heading Indicator, Vertical Speed Indicator and Turn Coordinator.
 - **Python/PyQt (Simulador Superficies de Control)**: Interfaz gráfica en inspirada en la página Flight Controls (F/CTL) del sistema ECAM de Airbus, donde se muestran en tiempo real las superficies de control. Ailerons, Elevators, Rudder y Spoilers.
 
-El propósito de la maqueta es que se realizan movimientos sobre ella para simular cambios en la orientación o la actitud. La manipulación del potenciómetro y el joystick aportan entradas para la velocidad y el movimiento de las superficies de control entre otras cosas.
+El propósito de la maqueta es realizar movimientos sobre ella para simular cambios en la orientación o la actitud. La manipulación del potenciómetro y el joystick aportan entradas para la velocidad y el movimiento de las superficies de control, entre otras cosas.
 
 El proyecto demuestra la integración entre hardware y software para adquirir, procesar, transmitir y visualizar parámetros de vuelo en tiempo real.
 ***Tecnologías Usadas:***
@@ -19,4 +19,4 @@ El proyecto demuestra la integración entre hardware y software para adquirir, p
 - *Sensores: Pololu AltIMU-10 v5 (acelerómetro, giroscopio, magnetómetro y barómetro), Potenciómetro y Joystick PS2*
 - *Lenguajes de programación: Arduino, Python y MATLAB.*
 - *Protocolos de comunicación: I²C y UDP.*
-- *Procesamiento de señales: Filtro complementario, Calibración Hard-Iron sobre el magnetómetro, compoensación por inclinación.*
+- *Procesamiento de señales: Filtro complementario, Calibración Hard-Iron sobre el magnetómetro, compensación por inclinación.*
