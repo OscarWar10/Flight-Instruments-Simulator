@@ -14,6 +14,7 @@ El sistema consiste en una maqueta de avión equipada con un **Microcontrolador 
 El propósito de la maqueta es realizar movimientos sobre ella para simular cambios en la orientación o la actitud. La manipulación del potenciómetro y el joystick aportan entradas para la velocidad y el movimiento de las superficies de control, entre otras cosas.
 
 El proyecto demuestra la integración entre hardware y software para adquirir, procesar, transmitir y visualizar parámetros de vuelo en tiempo real.
+
 ***Tecnologías Usadas:***
 - *Microcontrolador: ESP32-WROOM-32 38 pines.*
 - *Sensores: Pololu AltIMU-10 v5 (acelerómetro, giroscopio, magnetómetro y barómetro), Potenciómetro y Joystick PS2*
