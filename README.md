@@ -20,7 +20,7 @@ El siguiente circuito iría incorporado en el interior de la maqueta con la IMU 
 </p>
 
 ## 2. Simulador de Instrumentos de Vuelo - SIV.
-Aplicación desarrollada en MATLAB/Simulink en la que se muestran los seis instrumentos de vuelo principales (Six Pack): Airspeed Indicator, Attitude Indicator, Altimeter, Heading Indicator, Vertical Speed Indicator and Turn Coordinator.
+Aplicación desarrollada en MATLAB/Simulink en la que se muestran los seis instrumentos de vuelo principales (Six Pack): Airspeed Indicator, Attitude Indicator, Altimeter, Heading Indicator, Vertical Speed Indicator y Turn Coordinator.
 
 La orientación y los movimientos que se hagan sobre la maqueta y el potenciómetro se verán reflejados en la información presentada por estos instrumentos.
 
@@ -35,10 +35,13 @@ Aplicación desarrollada en Python mediante PyQt que consiste en una UI inspirad
 
 El joystick controla el movimiento de las superficies, que se representa de forma dinámica en la UI.
 
+La aplicación cuenta con un socket UDP para la recepción de los datos por parte de la ESP32. Además, realiza un preprocesado de los datos: eliminación de outliers, normalización, eliminación de zona muerta y, por último, fuera de este preprocesado, una actualización periódica de la UI mediante QTimer.
+
 <p align="center">
   <img width="500" src="/Simulator-FYP/Media/SSC.png">
 </p>
 
+##
 
 El proyecto demuestra la integración entre hardware y software para adquirir, procesar, transmitir y visualizar parámetros de vuelo en tiempo real.
 
