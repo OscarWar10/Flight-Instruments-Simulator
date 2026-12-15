@@ -45,4 +45,11 @@ The application uses a UDP socket to receive data from the ESP32. It also perfor
 
 The project demonstrates the integration of hardware and software for acquiring, processing, transmitting and visualizing flight parameters in real time.
 
+### ***Technologies Used:***
+- *Microcontroller: ESP32-WROOM-32, 38 pins.*
+- *Sensors: Pololu AltIMU-10 v5 (accelerometer, gyroscope, magnetometer and barometer), potentiometer and PS2 joystick.*
+- *Programming languages: Arduino, Python and MATLAB.*
+- *Communication protocols: I²C and UDP.*
+- *Signal processing: Complementary filter, hard-iron magnetometer calibration and tilt compensation.*
+
 
